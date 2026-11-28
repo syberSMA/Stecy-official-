@@ -81,3 +81,31 @@ sewaktu-waktu hilang).
 ================================================
 Selesai. Tinggal upload & isi kode verifikasi Search Console.
 ================================================
+
+------------------------------------------------
+6) UPDATE PENTING (perbaikan bug)
+------------------------------------------------
+Versi sebelumnya punya bug: Content-Security-Policy yang terlalu ketat
+(script-src 'self') diam-diam MEMBLOKIR script carousel yang ditulis
+inline di dalam index.html. Akibatnya tombol tab "PROFILE" dan "ARTIKEL"
+tidak merespons sama sekali saat diklik/di-tap — itu sebabnya artikel
+terlihat "tidak ada".
+
+Sudah diperbaiki dengan cara yang lebih benar (bukan melemahkan CSP):
+semua kode carousel dipindah ke file terpisah **script.js** dan
+dipanggil lewat <script src="script.js"></script>. CSP tetap ketat
+(script-src 'self', tanpa 'unsafe-inline') tapi sekarang beneran
+berjalan karena file JS-nya dianggap "same-origin", bukan inline.
+
+Pastikan file script.js ikut ter-upload ke hosting, sejajar dengan
+index.html — tanpa file ini carousel tidak akan berfungsi.
+
+Tambahan di update ini:
+- Artikel diperbanyak jadi 6 artikel + 4 FAQ (dengan FAQPage schema
+  supaya berpotensi tampil sebagai rich snippet di hasil pencarian
+  Google).
+- Icon tombol link sekarang pakai warna khas masing-masing layanan
+  (Gmail merah, YouTube merah, WhatsApp hijau, donate pink) supaya
+  lebih gampang dikenali, bukan ikon polos satu warna semua.
+- File verifikasi Google (googled52e64657b626327.html) yang sudah kamu
+  pasang sebelumnya ikut dibawa ke paket ini — tidak perlu setup ulang.

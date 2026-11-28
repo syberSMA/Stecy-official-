@@ -1,0 +1,25 @@
+# ================= KEAMANAN DASAR =================
+# Upload file ini ke root hosting (sejajar dengan index.html)
+# Hanya berfungsi jika hosting menggunakan Apache + mod_headers aktif
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+  Header set Content-Security-Policy "default-src 'self'; img-src 'self' https://files.catbox.moe data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';"
+</IfModule>
+
+# Matikan directory listing
+Options -Indexes
+
+# Blokir akses ke file tersembunyi (.env, .git, dll)
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+# Paksa HTTPS (hapus komentar jika SSL sudah aktif di hosting)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
