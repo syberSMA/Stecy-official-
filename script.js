@@ -8,15 +8,16 @@ var hs=$("#heroSubs");if(hs)hs.textContent=D.subscribers||"YouTube";
 /* video */
 var vg=$("#vids");
 function vid(u){var m=String(u||"").match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return m&&m[1]}
-if(vg){var n=0;(D.videos||[]).forEach(function(v){var id=vid(v.url);n++;
-var a=el("a","card vid");a.href=id?"https://www.youtube.com/watch?v="+id:CH+"/videos";a.target="_blank";a.rel="noopener noreferrer";
-var th=el("div","th"),im=el("img");
-if(id){im.src="https://img.youtube.com/vi/"+id+"/hqdefault.jpg";im.alt="Thumbnail "+(v.title||"video");im.loading="lazy"}
-else{im.src="https://files.catbox.moe/5td0cu.png";im.alt="Logo @stecymc";im.style.cssText="width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--line)"}
-th.appendChild(im);
-var t=el("div","t");t.appendChild(el("h3",null,v.title||"Video terbaru"));t.appendChild(el("small",null,[v.date,v.views].filter(Boolean).join(" — ")));
-a.appendChild(th);a.appendChild(t);vg.appendChild(a)});
-if(!n){var c=el("div","card");c.appendChild(el("h3",null,"Video terbaru ada di kanal YouTube"));vg.appendChild(c)}}
+if(vg){(D.videos||[]).forEach(function(v){var id=vid(v.url);if(!id)return;
+var a=el("div","card vid"),th=el("div","th"),im=el("img");
+im.src="https://img.youtube.com/vi/"+id+"/hqdefault.jpg";im.alt="Thumbnail "+v.title;im.loading="lazy";th.appendChild(im);
+var pb=el("button","play");pb.type="button";pb.setAttribute("aria-label","Putar video: "+v.title);
+pb.innerHTML='<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+pb.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0";f.title=v.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;th.textContent="";th.appendChild(f)});
+th.appendChild(pb);
+var t=el("div","t");t.appendChild(el("h3",null,v.title));t.appendChild(el("small",null,[v.date,v.views].filter(Boolean).join(" — ")));
+var ly=el("div");var l=el("a",null,"Buka di YouTube");l.href="https://www.youtube.com/watch?v="+id;l.target="_blank";l.rel="noopener noreferrer";ly.appendChild(l);t.appendChild(ly);
+a.appendChild(th);a.appendChild(t);vg.appendChild(a)})}
 /* nav aktif */
 var secs=$$("main section[id]"),lk=$$(".links a");
 if("IntersectionObserver"in window){

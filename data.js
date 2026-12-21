@@ -8,10 +8,10 @@ window.STECY = {
   subscribers: "3.237",
   updated: "21 Des 2026",
   videos: [
-    { title: "HORIZON CLIENT 0.15.10 | NO LAG 20…", date: "21 Des 2026", views: "2 rb x ditonton" },
-    { title: "Stecy Master Version 3.4.4 Updat…", date: "21 Des 2026", views: "800 x ditonton" },
-    { title: "Saturn Client 0.14.3 Unlock All", date: "Awal Des 2026", views: "1,2 rb x ditonton" },
-    { title: "BACA BACAIN KOMEN KALIAN SP… (QNA Special 3000 Sub)", date: "Nov 2026", views: "354 x ditonton" },
-    { title: "New update? Game tiruan minecraft!! C… (Craftman End)", date: "Nov 2026", views: "1,7 rb x ditonton" }
+    { url: "https://youtu.be/YX4Zg3WK_YI", title: "Horizon Client 0.15.10", date: "21 Des 2026", views: "2 rb x ditonton" },
+    { url: "https://youtu.be/N7RhQidvPeQ", title: "Stecy Master Version 3.4.4 Update", date: "21 Des 2026", views: "800x ditonton" },
+    { url: "https://youtu.be/sBpLoiWh8So", title: "Saturn Client 0.14.3 Unlock All", date: "Awal Des 2026", views: "1,2 rb x ditonton" },
+    { url: "https://youtu.be/dIF2O864AB0", title: "QNA Special 3000 Sub: baca komen kalian", date: "Nov 2026", views: "354x ditonton" },
+    { url: "https://youtu.be/q8JR9KpB0IA", title: "New Update Craftman End", date: "Nov 2026", views: "1,7 rb x ditonton" }
   ]
 };
