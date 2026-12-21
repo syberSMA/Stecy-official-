@@ -109,3 +109,15 @@ Tambahan di update ini:
   lebih gampang dikenali, bukan ikon polos satu warna semua.
 - File verifikasi Google (googled52e64657b626327.html) yang sudah kamu
   pasang sebelumnya ikut dibawa ke paket ini — tidak perlu setup ulang.
+
+
+------------------------------------------------
+7) UPDATE v2 (redesign UI + konten resmi)
+------------------------------------------------
+- File baru: style.css, data.js. Tema baru biru-kuning, card berbingkai tegas.
+- ISI SUBSCRIBER & VIDEO: buka data.js, isi "subscribers" dan tempel link
+  video di "videos" (thumbnail otomatis dari YouTube). Upload ulang data.js.
+- Verifikasi Google: file googled52e64657b626327.html tetap dipakai.
+- SEO: title, H1, JSON-LD (Person, WebSite, SoftwareApplication, FAQPage)
+  memakai nama Stecy MC / @stecymc / StecyMC / ZacoLauncher / StecyMaster.
+  Setelah upload, di Search Console klik "Request indexing" untuk URL utama.
