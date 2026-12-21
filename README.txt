@@ -121,3 +121,5 @@ Tambahan di update ini:
 - SEO: title, H1, JSON-LD (Person, WebSite, SoftwareApplication, FAQPage)
   memakai nama Stecy MC / @stecymc / StecyMC / ZacoLauncher / StecyMaster.
   Setelah upload, di Search Console klik "Request indexing" untuk URL utama.
+
+Catatan verifikasi Google: verifikasi memakai FILE googled52e64657b626327.html (sudah cukup). Tag meta placeholder sudah dihapus.

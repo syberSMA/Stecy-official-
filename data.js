@@ -3,7 +3,7 @@
    updated     : tanggal data
    videos      : title, date, views wajib diisi manual.
                  Tambahkan "url" (link video YouTube) kalau mau thumbnail asli muncul
-                 dan kartu langsung membuka video itu. Tanpa url, kartu membuka daftar video kanal. */
+                 dan kartu langsung membuka video itu. Tanpa url, kartu membuka daftar video channel. */
 window.STECY = {
   subscribers: "3.237",
   updated: "21 Des 2026",
